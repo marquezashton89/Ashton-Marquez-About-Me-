@@ -3,21 +3,115 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Ashton Marquez</title>
+  <title>Hello World! | My First Webpage</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      max-width: 900px;
+      min-height: 100vh;
+      margin: 0 auto;
+      padding: 24px;
+      color: #382b2d;
+      background-color: #ffe4ec;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    header,
+    main section,
+    footer {
+      margin-bottom: 20px;
+      padding: 24px;
+      background-color: #fff8fa;
+      border: 2px solid #e8a9ba;
+      border-radius: 14px;
+    }
+
+    header,
+    footer {
+      text-align: center;
+    }
+
+    h1,
+    h2 {
+      color: #9c536b;
+    }
+
+    h1 {
+      margin-top: 0;
+      font-size: clamp(2rem, 6vw, 3rem);
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+
+    img {
+      display: block;
+      width: 170px;
+      max-width: 100%;
+      height: auto;
+      margin: 16px auto;
+      border: 4px solid #e8a9ba;
+      border-radius: 14px;
+    }
+
+    .home-button {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 10px 18px;
+      color: #ffffff;
+      background-color: #9c536b;
+      border: 2px solid #9c536b;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .home-button:hover {
+      color: #81425a;
+      background-color: #fff8fa;
+    }
+
+    .home-button:focus-visible {
+      outline: 3px solid #81425a;
+      outline-offset: 3px;
+    }
+
+    @media (max-width: 500px) {
+      body {
+        padding: 12px;
+      }
+
+      header,
+      main section,
+      footer {
+        padding: 18px;
+      }
+    }
+  </style>
 </head>
 <body>
   <header>
-    <h1>Ashton Marquez</h1>
+    <h1>Hello, World!</h1>
+    <a
+      class="home-button"
+      href="https://marquezashton89.github.io/my-first-website/"
+    >
+      Return to My Portfolio Home Page
+    </a>
   </header>
   <main>
     <section>
-      <h2>About Me</h2>
-      <img src="images/cat.jpeg" alt="A cat looking at the camera" width="170">
-      <p>
-        My name is Ashton. I enjoy learning new things, expressing myself creatively,
-        and building a successful future. I love spending time with my family and exploring
-        my interests in IT, cybersecurity, and personal growth.
-      </p>
+      <h2>My Cat</h2>
+      <img
+        src="images/cat.jpeg"
+        alt="A cat looking at the camera"
+        width="170"
+      >
     </section>
 <section>
   <h2>My Hobbies</h2>
@@ -25,8 +119,8 @@
   <article>
     <h3>Singing and Music</h3>
     <p>
-      Singing is one of my favorite hobbies. I enjoy listening to and singing
-      different genres because each one creates a unique feeling.
+      Singing is one of my favorite hobbies. I enjoy listening to and
+      singing different genres because each one creates a unique feeling.
     </p>
   </article>
 
@@ -46,6 +140,27 @@
 </section>
 
 <section>
+  <h2>What I’m Studying</h2>
+  <p>
+    I’m studying Information Technology and building my knowledge of
+    computers, operating systems, networking, cloud computing, IT support,
+    and cybersecurity. I’m also learning HTML, CSS, and JavaScript for
+    web development.
+  </p>
+</section>
+
+<section>
+  <h2>Skills I’ve Practiced</h2>
+  <ul>
+    <li>Creating a webpage with HTML</li>
+    <li>Organizing content with headings, paragraphs, and lists</li>
+    <li>Adding an image with descriptive alt text</li>
+    <li>Using CSS to style a page</li>
+    <li>Learning new technology and troubleshooting problems</li>
+  </ul>
+</section>
+
+<section>
   <h2>My Life Goals</h2>
   <p>
     I want to continue growing, build a stable future, and create a career
@@ -60,12 +175,6 @@
     <li>Support the people I love</li>
   </ol>
 </section>
-
-<p>
-  <a href="https://marquezashton89.github.io/my-first-website/">
-    Return to My Portfolio
-  </a>
-</p>
 
   </main>
   <footer>
